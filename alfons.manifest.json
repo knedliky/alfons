@@ -6410,7 +6410,7 @@
     },
     {
       "name": "--bench-bg",
-      "value": "var(--foundry-black)",
+      "value": "color-mix( in oklab, color-mix(in oklab, var(--foundry-black), var(--gantry-orange) 16%), black 40% )",
       "file": "themes/meccano.css",
       "category": "colours",
       "surface": "public",

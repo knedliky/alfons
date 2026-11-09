@@ -36,7 +36,8 @@
 		   ground); dense text areas — article bodies, list sheets — float on it
 		   as flat --surface-page panels with a hairline edge and soft shadow."
 		   So --surface-page is the PANEL that floats on the ground, and the
-		   ground itself is --bench-bg, which is --foundry-black.
+		   ground itself is --bench-bg, a warm ember brown darker than
+		   --foundry-black (see WORKBENCH below).
 
 		   The retune mapped --bg-primary at --surface-page on the strength of
 		   the name, which lifted the entire site five RGB points before the
@@ -210,8 +211,22 @@
 		   line every 160px, lit by a warm gantry rake grazing from the upper
 		   left. The .mcn-bench class in base.css composes these; the site
 		   already carried a 40px grid, so this formalises what was there.
-		   The two line colours are literal, so they are primitives. */
-		--bench-bg: var(--foundry-black);
+		   The two line colours are literal, so they are primitives.
+
+		   The ground is warmer and darker than --foundry-black: an ember
+		   brown, oklch(16% 0.02 60), rgb(20, 11, 5). The website carried this
+		   value in its own layer until 2026-10-30; when that layer went, the
+		   ground fell back to the near-neutral --foundry-black and read as
+		   grey haze under the rake (AL-BUG-011). It is derived from the rake's
+		   own hue, gantry orange, so the light and the ground agree, then
+		   darkened; the mix lands within one channel step of the target.
+		   --foundry-black itself stays as it is, because it also sets text on
+		   light plastics and every neutral ramp derives from it. */
+		--bench-bg: color-mix(
+			in oklab,
+			color-mix(in oklab, var(--foundry-black), var(--gantry-orange) 16%),
+			black 40%
+		);
 		--bench-rake: radial-gradient(
 			120% 150% at 20% -25%,
 			color-mix(in oklab, var(--gantry-orange), transparent 86%),
