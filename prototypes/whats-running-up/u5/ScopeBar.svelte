@@ -26,7 +26,7 @@
 	 * because the bottom belongs to the scale control and that control must not
 	 * move when the scope does. Reported as the cost it is.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import { clockTime } from './tasks.ts';
 	import type { ScopeContents } from './scope.ts';
 

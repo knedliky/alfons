@@ -57,7 +57,7 @@
 	 * Alfons's Modal was checked and rejected; the reasons are recorded in the
 	 * report and in Page.svelte.
 	 */
-	import { Button, Chip, Icon } from '@alfons/design';
+	import { Button, Chip, Icon } from '@motivka/design';
 	import { documentedLine, phasesOf, type Project, type Release } from './hierarchy.ts';
 	import StatusMark from './StatusMark.svelte';
 

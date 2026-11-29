@@ -92,7 +92,7 @@
 	 * identity, let metadata move underneath it, and the cost disappears without
 	 * hiding a single column at any breakpoint.
 	 */
-	import { Button } from '@alfons/design';
+	import { Button } from '@motivka/design';
 	import StatusMark from './StatusMark.svelte';
 
 	let {

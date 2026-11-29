@@ -6,7 +6,7 @@
 	 * Results replace this pane rather than floating over it, so the release index
 	 * on one side and the task dossier on the other both stay put while you look.
 	 */
-	import { Pill } from '@alfons/design';
+	import { Pill } from '@motivka/design';
 	import PhaseMeter from './PhaseMeter.svelte';
 	import TaskRow from './TaskRow.svelte';
 	import type { Release, Task, TaskStatus } from './corpus.ts';

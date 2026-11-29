@@ -38,7 +38,7 @@
 	 * itself; and the empty state is not a dead end, because a map with zero
 	 * runners is still the whole corpus, dimmed, navigable, with nothing lit.
 	 */
-	import { Button, Header, Icon, PageFrame } from '@alfons/design';
+	import { Button, Header, Icon, PageFrame } from '@motivka/design';
 	import { SvelteMap } from 'svelte/reactivity';
 	import { decodeTarget, encodeTarget, sameTarget, targetKey, type Target } from './camera.ts';
 	import EmptyNotice from './EmptyNotice.svelte';

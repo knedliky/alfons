@@ -7,7 +7,7 @@
 	 * three it is the comparison, state by state.
 	 */
 	import type { Component } from 'svelte';
-	import { ToggleGroup } from '@alfons/design';
+	import { ToggleGroup } from '@motivka/design';
 	import HostFrame from './HostFrame.svelte';
 	import { bandStates, type BandState, type ColourMode } from './release.ts';
 

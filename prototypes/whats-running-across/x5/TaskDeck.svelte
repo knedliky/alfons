@@ -15,7 +15,7 @@
 	 * screen reader than one card plus a gesture, and there is no longer a
 	 * button on card three for a reader tabbing off card one to land on.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import type { RunningTask } from './tasks.ts';
 	import TaskCard from './TaskCard.svelte';
 

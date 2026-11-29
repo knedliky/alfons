@@ -21,7 +21,7 @@
 	 * because a horizontal pager inside a vertical document is the known misery;
 	 * and zero cards is still one card, in NothingRunning.svelte.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import NothingRunning from './NothingRunning.svelte';
 	import TaskDeck from './TaskDeck.svelte';
 	import { runningTasks, type RunningTask } from './tasks.ts';

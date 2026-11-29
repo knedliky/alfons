@@ -30,7 +30,7 @@
 	 * every other feed event stay silent — announcing everything is as useless
 	 * as announcing nothing.
 	 */
-	import { Button, Container, Footer, Header, PageFrame, PageSection } from '@alfons/design';
+	import { Button, Container, Footer, Header, PageFrame, PageSection } from '@motivka/design';
 	import FeedNotice from './FeedNotice.svelte';
 	import NothingRunning from './NothingRunning.svelte';
 	import RunnerCard from './RunnerCard.svelte';

@@ -18,7 +18,7 @@
 	 *    focus belongs on the pager for the card now on screen, not on the top of
 	 *    the document.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import type { RunningTask } from './tasks.ts';
 	import TaskCard from './TaskCard.svelte';
 

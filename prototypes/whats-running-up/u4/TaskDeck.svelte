@@ -18,7 +18,7 @@
 	 * what stops it becoming a per-card overlay inside a horizontally scrolling,
 	 * snap-mandatory track, which is trap one waiting to happen.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import type { RunningTask } from './tasks.ts';
 	import TaskCard from './TaskCard.svelte';
 

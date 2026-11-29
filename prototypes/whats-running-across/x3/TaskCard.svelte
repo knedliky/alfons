@@ -27,7 +27,7 @@
 	 * real cost of this approach and it is named in the report rather than
 	 * papered over: from the landing state, going up is two taps, not one.
 	 */
-	import { Icon } from '@alfons/design';
+	import { Icon } from '@motivka/design';
 	import { elapsedSince, type RunningTask } from './tasks.ts';
 	import StatusMark from './StatusMark.svelte';
 

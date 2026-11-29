@@ -25,7 +25,7 @@
 	 * screen reader hears two plain buttons. The second is not fixable from
 	 * outside the component, so the page's live readout carries the announcement.
 	 */
-	import { ToggleGroup } from '@alfons/design';
+	import { ToggleGroup } from '@motivka/design';
 	import type { Scale } from './scale.ts';
 
 	let { scale, onchange }: { scale: Scale; onchange: (next: Scale) => void } = $props();

@@ -3,7 +3,7 @@
 	 * What's running — moving across — approach 4 of 5: Peek, then commit
 	 *
 	 * PROMOTED. Every component this page composed locally now lives in the
-	 * library, and this page imports only '@alfons/design' plus its own data and
+	 * library, and this page imports only '@motivka/design' plus its own data and
 	 * navigation modules (corpus.ts, tasks.ts, journey.ts, scale.ts — which are
 	 * the page's job, not the library's).
 	 *
@@ -50,7 +50,7 @@
 		ScaleControl,
 		TaskDeck,
 		TaskGrid
-	} from '@alfons/design';
+	} from '@motivka/design';
 	import { findProject, findRelease, releases, releasesOf } from './corpus.ts';
 	import type { Scale } from './scale.ts';
 	import { decodeJourney, encodeJourney, indexOnStack, sameFrame, type Frame } from './journey.ts';

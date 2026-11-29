@@ -301,8 +301,8 @@ export function getComponent(manifest: Manifest, name: string, storybookBase: st
 		name: component.name,
 		category: component.category,
 		summary: component.summary,
-		importPath: '@alfons/design',
-		importStatement: `import { ${component.name} } from '@alfons/design';`,
+		importPath: '@motivka/design',
+		importStatement: `import { ${component.name} } from '@motivka/design';`,
 		props: component.props,
 		propsSource: component.propsSource,
 		slots: slotsOf(component),
@@ -448,22 +448,22 @@ export function listSurfaces(manifest: Manifest) {
 		surfaces: [
 			{
 				name: 'public',
-				stylesheet: '@alfons/design/public',
+				stylesheet: '@motivka/design/public',
 				tokenCount: count('public'),
 				legalTokens: 'Every token defined outside admin.css.',
 				note: 'The default. An --admin-* token on a public surface is a rule violation.'
 			},
 			{
 				name: 'admin',
-				stylesheet: '@alfons/design/admin',
+				stylesheet: '@motivka/design/admin',
 				tokenCount: count('public') + count('admin'),
 				legalTokens: 'Public tokens plus the --admin-* set.',
 				note: 'admin.css layers on top of public.css and requires it to be imported first.'
 			}
 		],
 		alsoImport: [
-			{ specifier: '@alfons/design/base', purpose: 'Global styles, typography and utilities.' },
-			{ specifier: '@alfons/design/form-states', purpose: 'Shared form validation states.' }
+			{ specifier: '@motivka/design/base', purpose: 'Global styles, typography and utilities.' },
+			{ specifier: '@motivka/design/form-states', purpose: 'Shared form validation states.' }
 		]
 	};
 }

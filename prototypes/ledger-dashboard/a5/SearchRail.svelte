@@ -9,7 +9,7 @@
 	 *
 	 * The rows are ruled, not carded. A result is a line in a ledger.
 	 */
-	import { Input } from '@alfons/design';
+	import { Input } from '@motivka/design';
 	import { searchTasks, type Task } from './ledger-corpus';
 	import StatusMark from './StatusMark.svelte';
 

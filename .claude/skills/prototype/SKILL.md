@@ -118,7 +118,7 @@ the old approaches).
 1. Call `promote_prototype` with the winning page source and its local
    component sources. Follow the returned checklist in order: scaffold and land
    every required component in `src/components/` with stories; the page itself
-   moves to its consumer importing only `@alfons/design`.
+   moves to its consumer importing only `@motivka/design`.
 2. `bun run manifest && bun run manifest:check && bun run lint && bun run
 mcp:smoke`.
 3. Record the losing approaches' reasoning in the release document — what each

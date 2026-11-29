@@ -48,7 +48,7 @@
 	 * is no way up at all, because there is no task to go up from. The upward
 	 * move exists only where a task is being read.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import { findProject, findRelease, releasesOf } from './corpus.ts';
 	import NothingRunning from './NothingRunning.svelte';
 	import ProjectScreen from './ProjectScreen.svelte';

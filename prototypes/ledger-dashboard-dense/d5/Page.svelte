@@ -31,7 +31,7 @@
 		PageFrame,
 		PageHeader,
 		PageSection
-	} from '@alfons/design';
+	} from '@motivka/design';
 	import PhaseMeter from './PhaseMeter.svelte';
 	import StatusMark from './StatusMark.svelte';
 	import TaskTable, { type SortColumn } from './TaskTable.svelte';

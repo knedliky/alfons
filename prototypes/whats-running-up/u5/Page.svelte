@@ -57,7 +57,7 @@
 	 * that has to scroll, and a rail that stops being a rail — and all three are
 	 * written up in the report.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import NothingRunning from './NothingRunning.svelte';
 	import ScaleControl from './ScaleControl.svelte';
 	import ScopeBar from './ScopeBar.svelte';

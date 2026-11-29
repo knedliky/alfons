@@ -4,7 +4,7 @@
  * A package dependency cannot stop an agent reinventing a component, because
  * it is only consulted once the author already knows what to import. A service
  * can, because asking it is cheaper than guessing. That is the whole argument
- * for this existing alongside @alfons/design rather than instead of it.
+ * for this existing alongside @motivka/design rather than instead of it.
  *
  * The tool descriptions below are load-bearing. They are the only thing a
  * calling agent reads before choosing, so they are written to say when to

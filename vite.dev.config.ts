@@ -13,7 +13,7 @@ const fromRoot = (path: string) => fileURLToPath(new URL(path, import.meta.url))
 // discovered from prototypes/ via import.meta.glob, so provisioning a round is
 // writing files: HMR picks them up with nothing to restart.
 //
-// The aliases resolve '@alfons/design' exactly as a consumer's bundler would
+// The aliases resolve '@motivka/design' exactly as a consumer's bundler would
 // via the exports map (types and svelte conditions point at src). Prototype
 // markup therefore imports the library by its published name, which is what
 // lets a winning page move to a real consumer unchanged.
@@ -47,10 +47,10 @@ export default defineConfig({
 	],
 	resolve: {
 		alias: {
-			'@alfons/design/public': fromRoot('./src/tokens/public.css'),
-			'@alfons/design/base': fromRoot('./src/tokens/base.css'),
-			'@alfons/design/form-states': fromRoot('./src/tokens/form-states.css'),
-			'@alfons/design': fromRoot('./src/index.ts')
+			'@motivka/design/public': fromRoot('./src/tokens/public.css'),
+			'@motivka/design/base': fromRoot('./src/tokens/base.css'),
+			'@motivka/design/form-states': fromRoot('./src/tokens/form-states.css'),
+			'@motivka/design': fromRoot('./src/index.ts')
 		}
 	},
 	server: {

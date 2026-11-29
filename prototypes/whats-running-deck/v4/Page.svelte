@@ -38,7 +38,7 @@
 	 * scrolling document is the known misery, so the document is exactly one screen
 	 * tall and the footer is dropped.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import NothingRunning from './NothingRunning.svelte';
 	import ScaleControl from './ScaleControl.svelte';
 	import TaskDeck from './TaskDeck.svelte';

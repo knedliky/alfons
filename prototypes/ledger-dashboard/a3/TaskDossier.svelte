@@ -5,7 +5,7 @@
 	 * the whole bet of this approach: the payoff is the neighbours, and a drawer
 	 * covers exactly the thing you came to see.
 	 */
-	import { Pill } from '@alfons/design';
+	import { Pill } from '@motivka/design';
 	import StatusMark from './StatusMark.svelte';
 	import type { Task } from './corpus.ts';
 

@@ -23,7 +23,7 @@
 	 * what an atom shaped around a label and a variant is for.
 	 */
 	import { slide } from 'svelte/transition';
-	import { Icon } from '@alfons/design';
+	import { Icon } from '@motivka/design';
 
 	interface Props {
 		task: RunningTask;

@@ -32,7 +32,7 @@
 	 * rotated `AL-014` in mono — below that the peek is a hint that something
 	 * exists, at that width it says which thing.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import type { RunningTask } from './tasks.ts';
 	import PeekEdge from './PeekEdge.svelte';
 	import TaskCard from './TaskCard.svelte';

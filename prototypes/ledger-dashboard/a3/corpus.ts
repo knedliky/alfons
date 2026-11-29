@@ -240,7 +240,7 @@ export const tasks: Task[] = [
 			}
 		],
 		steps: [
-			'Stand up vite.dev.config.ts aliasing @alfons/design to src',
+			'Stand up vite.dev.config.ts aliasing @motivka/design to src',
 			'Glob prototypes/*/round.json and prototypes/*/*/Page.svelte',
 			'History-based routing at /dev/<page>/<approach>',
 			'ApproachPager across the round',

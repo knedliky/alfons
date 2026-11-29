@@ -151,7 +151,7 @@ function seedPage(
 		`\t * construction so the build can be watched live at /dev/${round.page}.\n` +
 		`\t * Remove the marker when the region is finished.\n` +
 		`\t */\n` +
-		(imports.length ? `\timport { ${imports.join(', ')} } from '@alfons/design';\n` : '') +
+		(imports.length ? `\timport { ${imports.join(', ')} } from '@motivka/design';\n` : '') +
 		`</script>\n\n` +
 		shellOpen +
 		headerSnippet +
@@ -341,7 +341,7 @@ export function promotePrototype(manifest: Manifest, request: PromotionRequest) 
 		})),
 		checklist: [
 			'Create every component under newComponentsRequired in src/components/, with stories.',
-			'Move the winning page markup to its consumer (or keep it staged here) importing only @alfons/design.',
+			'Move the winning page markup to its consumer (or keep it staged here) importing only @motivka/design.',
 			'bun run manifest, then bun run manifest:check — the new components must appear as derived facts.',
 			'Re-run review_markup over the final markup; deliberate rule breaks need a recorded decision, not silence.',
 			'Record the losing approaches’ reasoning in the round release’s document, then delete prototypes/' +

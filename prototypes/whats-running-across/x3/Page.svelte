@@ -35,7 +35,7 @@
 	 * runs still has everywhere they recently were.
 	 */
 	import { untrack } from 'svelte';
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import { findProject, findRelease, releasesOf } from './corpus.ts';
 	import NothingRunning from './NothingRunning.svelte';
 	import PlaceScreen from './PlaceScreen.svelte';

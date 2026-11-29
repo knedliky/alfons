@@ -47,7 +47,7 @@
 	 * from the winning approach: a horizontal pager inside a vertically scrolling
 	 * document is the known misery.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import NothingRunning from './NothingRunning.svelte';
 	import ProjectScale from './ProjectScale.svelte';
 	import ReleaseScale from './ReleaseScale.svelte';

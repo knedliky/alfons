@@ -38,7 +38,7 @@
 		PageFrame,
 		PageHeader,
 		PageSection
-	} from '@alfons/design';
+	} from '@motivka/design';
 	import { untrack } from 'svelte';
 	import KeyCap from './KeyCap.svelte';
 	import KeyLegend, { type KeyGroup } from './KeyLegend.svelte';

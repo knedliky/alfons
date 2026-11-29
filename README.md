@@ -1,6 +1,6 @@
-# Alfons
+# Motivka design
 
-Alfons is the design system for externally-facing SvelteKit projects: Svelte 5 components,
+`@motivka/design` (formerly Alfons) is the design system for externally-facing SvelteKit projects: Svelte 5 components,
 CSS design tokens, and the rules that keep them coherent.
 
 It is exposed through three surfaces over one generated manifest — a package consumed at
@@ -11,10 +11,10 @@ catalogue served at `/alfons`.
 
 ```bash
 # Via git URL
-bun add git+https://github.com/knedliky/motif
+bun add git+https://github.com/knedliky/alfons
 ```
 
-Do not vendor Alfons into a consuming repository. A copy diverges silently; a dependency
+Do not vendor the design system into a consuming repository. A copy diverges silently; a dependency
 cannot.
 
 ## Usage
@@ -25,8 +25,8 @@ Import order matters — `public.css` defines what `base.css` references. It car
 theme, the admin overlay included; there is no separate admin entry point.
 
 ```css
-@import '@alfons/design/public';
-@import '@alfons/design/base';
+@import '@motivka/design/public';
+@import '@motivka/design/base';
 ```
 
 A theme is applied with `data-theme`, never from script: `<div data-theme="admin">` puts its
@@ -42,7 +42,7 @@ Dark is the sole colour mode. Pin it statically on `<html>`:
 
 ```svelte
 <script>
-	import { Button, Input, Card, PageLayout, PageSection } from '@alfons/design';
+	import { Button, Input, Card, PageLayout, PageSection } from '@motivka/design';
 </script>
 ```
 

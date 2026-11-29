@@ -19,7 +19,7 @@
 		MainLayout,
 		PageFrame,
 		PageSection
-	} from '@alfons/design';
+	} from '@motivka/design';
 	import LiveTicker from './LiveTicker.svelte';
 	import ReleaseBody from './ReleaseBody.svelte';
 	import ReleaseIndex from './ReleaseIndex.svelte';

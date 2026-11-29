@@ -14,7 +14,7 @@
 	 * down to 400, 3rem down to 0.75rem — so colour is left free to mean one
 	 * thing only, which is status.
 	 */
-	import { Footer, Header, PageFrame, PageSection } from '@alfons/design';
+	import { Footer, Header, PageFrame, PageSection } from '@motivka/design';
 
 	import FigureBand from './FigureBand.svelte';
 	import PhaseTimeline from './PhaseTimeline.svelte';

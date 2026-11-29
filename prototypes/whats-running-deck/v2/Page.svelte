@@ -35,7 +35,7 @@
 	 *    content. The rail goes with the tasks, because a pager with one
 	 *    destination is furniture pretending to be a control.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import TaskDeck from './TaskDeck.svelte';
 	import { runningTasks, type RunningTask } from './tasks.ts';
 

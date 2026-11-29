@@ -19,7 +19,7 @@
 	 * left when the scrollbar has gone.
 	 */
 	import { tick } from 'svelte';
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 
 	let {
 		index,

@@ -20,7 +20,7 @@
 	 * express a non-running status, so offering a settled task as a way down
 	 * would be a door painted on a wall.
 	 */
-	import { Icon, Pill } from '@alfons/design';
+	import { Icon, Pill } from '@motivka/design';
 	import type { Release } from './corpus.ts';
 	import { isSettled, runningCount, tasksByPhase } from './corpus.ts';
 	import StatusMark from './StatusMark.svelte';

@@ -15,7 +15,7 @@
 	 * vertical document. The only other scroller is inside a card, and it only
 	 * exists when a title is long enough to need it.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import type { RunningTask } from './tasks.ts';
 	import TaskCard from './TaskCard.svelte';
 

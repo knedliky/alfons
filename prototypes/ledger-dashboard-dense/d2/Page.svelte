@@ -29,7 +29,7 @@
 		PageFrame,
 		PageHeader,
 		PageSection
-	} from '@alfons/design';
+	} from '@motivka/design';
 	import BandedTable, { type Band, type SortColumn } from './BandedTable.svelte';
 	import CompletionMeter from './CompletionMeter.svelte';
 	import StatusMark from './StatusMark.svelte';

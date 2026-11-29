@@ -27,7 +27,7 @@ export default defineConfig({
 
 			output: {
 				// Preserve the original module structure so each component
-				// file remains individually importable (e.g. @alfons/design/Button)
+				// file remains individually importable (e.g. @motivka/design/Button)
 				preserveModules: true,
 				// Strip the src/ prefix so dist/ mirrors the public API surface:
 				// components/atoms/Button.js not src/components/atoms/Button.js.
