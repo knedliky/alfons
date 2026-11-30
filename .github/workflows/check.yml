@@ -60,6 +60,12 @@ jobs:
       - name: mcp
         run: bun run mcp:smoke
 
+      # The loader's staleness check compares content, not mtimes, which a
+      # fresh checkout sets arbitrarily. This pins that a touched file is not
+      # a changed one, so the step above cannot go red on a current manifest.
+      - name: manifest freshness
+        run: bun run test:freshness
+
       # The rule fixtures, including the four cases that defeated a hand-rolled
       # scanner during AL-001. They are cheap and they are the only thing
       # standing between a rule and a silent false negative — retired-token

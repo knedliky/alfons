@@ -176,7 +176,12 @@ console.log('\nmanifest:check');
  */
 function brokenRepository(brokenTheme: string): string {
 	const dir = mkdtempSync(join(tmpdir(), 'alfons-themes-repo-'));
-	for (const path of ['scripts/generate-manifest.ts', 'scripts/psql.ts', 'src/manifest/types.ts']) {
+	for (const path of [
+		'scripts/generate-manifest.ts',
+		'scripts/psql.ts',
+		'src/manifest/types.ts',
+		'src/manifest/source-digest.ts'
+	]) {
 		mkdirSync(dirname(join(dir, path)), { recursive: true });
 		cpSync(join(ROOT, path), join(dir, path));
 	}

@@ -33,6 +33,7 @@ import { join, relative, basename, dirname } from 'node:path';
 import postcss from 'postcss';
 import ts from 'typescript';
 import { rows } from './psql.ts';
+import { sourceDigest } from '../src/manifest/source-digest.ts';
 import type {
 	Manifest,
 	ComponentEntry,
@@ -729,7 +730,8 @@ function buildDerived(): Manifest {
 		designDecisions: [],
 		tombstones: [],
 		tailwindShadowed: tailwindShadowedTokens(new Set(tokens.map((token) => token.name))),
-		unparsed: unparsed.sort()
+		unparsed: unparsed.sort(),
+		sourceDigest: sourceDigest(ROOT) ?? ''
 	};
 }
 
@@ -890,7 +892,8 @@ function derivedOnly(manifest: Manifest): Manifest {
 		designDecisions: [],
 		tombstones: [],
 		tailwindShadowed: manifest.tailwindShadowed,
-		unparsed: manifest.unparsed
+		unparsed: manifest.unparsed,
+		sourceDigest: manifest.sourceDigest
 	};
 }
 
