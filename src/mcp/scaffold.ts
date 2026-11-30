@@ -148,7 +148,7 @@ export function scaffoldComponent(manifest: Manifest, request: ScaffoldRequest):
 
 	const imports = [...new Set([...composes, ...(wrapper ? [wrapper] : [])])].sort();
 	const importLine = imports.length
-		? `\timport { ${imports.join(', ')} } from '@alfons/design';\n`
+		? `\timport { ${imports.join(', ')} } from '@motivka/design';\n`
 		: '';
 
 	const children = composes.length

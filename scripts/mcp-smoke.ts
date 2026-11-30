@@ -107,7 +107,7 @@ check(
 );
 check(
 	'returns an import statement',
-	button.importStatement === "import { Button } from '@alfons/design';"
+	button.importStatement === "import { Button } from '@motivka/design';"
 );
 
 const card = getComponent(manifest, 'Card', storybookBase()) as Record<string, never>;

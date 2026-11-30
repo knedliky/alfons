@@ -19,7 +19,7 @@
 	 * level — the pane slides off-screen with its track laid out, the same trick
 	 * the winning approach used to keep the deck's place under a pushed screen.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import type { Snippet } from 'svelte';
 
 	let {

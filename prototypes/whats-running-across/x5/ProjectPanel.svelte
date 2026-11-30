@@ -17,7 +17,7 @@
 	 * disables its down control while the reader stands here — an honest floor,
 	 * not a broken lift.
 	 */
-	import { Icon } from '@alfons/design';
+	import { Icon } from '@motivka/design';
 	import type { Project, Release } from './corpus.ts';
 
 	let {

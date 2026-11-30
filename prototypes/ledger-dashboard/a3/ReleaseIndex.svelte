@@ -7,7 +7,7 @@
 	 * dismissing anything. Search sits at the head of the rail rather than in a
 	 * toolbar corner, because it is the front door to the same column it filters.
 	 */
-	import { Input } from '@alfons/design';
+	import { Input } from '@motivka/design';
 	import type { Release, Task, TaskStatus } from './corpus.ts';
 
 	interface Props {

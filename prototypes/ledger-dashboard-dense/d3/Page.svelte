@@ -24,7 +24,7 @@
 		PageFrame,
 		PageHeader,
 		PageSection
-	} from '@alfons/design';
+	} from '@motivka/design';
 	import TaskTable, { type SortColumn } from './TaskTable.svelte';
 	import StatusMark from './StatusMark.svelte';
 	import {

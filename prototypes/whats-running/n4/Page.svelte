@@ -11,7 +11,7 @@
 	 * None is the state the page lives in most of the time, so it is not a notice
 	 * dropped into an otherwise-normal page; it takes the page over.
 	 */
-	import { Button, Container, Footer, Header, PageFrame, PageSection } from '@alfons/design';
+	import { Button, Container, Footer, Header, PageFrame, PageSection } from '@motivka/design';
 	import NothingRunning from './NothingRunning.svelte';
 	import OutcomeLegend from './OutcomeLegend.svelte';
 	import RunningTaskRow from './RunningTaskRow.svelte';

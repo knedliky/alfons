@@ -53,7 +53,7 @@
 	 * release can be seven swipes (the ticks jump straight there, but a tick
 	 * is a target, not a name).
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import AxisBar from './AxisBar.svelte';
 	import NothingRunning from './NothingRunning.svelte';
 	import PanelTrack from './PanelTrack.svelte';

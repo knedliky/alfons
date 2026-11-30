@@ -1,4 +1,4 @@
-# Alfons (design-system) — AGENTS.md
+# Motivka design (design-system) — AGENTS.md
 
 Operational rules for any agent working in this repository. `CLAUDE.md` holds the
 domain description the brain reads for routing and imports this file; keep rules
@@ -6,10 +6,10 @@ here and nowhere else.
 
 ## Project overview
 
-Alfons is the design system: one set of tokens and Svelte 5 components, exposed through
+The design system (`@motivka/design`, formerly Alfons) is one set of tokens and Svelte 5 components, exposed through
 three surfaces over a single generated manifest.
 
-- **The package** — `@alfons/design`, consumed at build time by SvelteKit projects.
+- **The package** — `@motivka/design`, consumed at build time by SvelteKit projects.
 - **The MCP server** — what agents call to discover components, scaffold new ones and have
   their markup reviewed. This is the surface that keeps the system consistent, because a
   package can be forked and drifted silently while a service cannot.
@@ -232,7 +232,7 @@ components each approach would require, promotion of the winner.
   `prototypes/<page>/round.json` plus `prototypes/<page>/<a1..a5>/Page.svelte`,
   globbed by the dev app, so provisioning is writing files and HMR does the
   rest. `plan_prototype_round` generates them; do not hand-write the shells.
-- **Prototype markup imports `@alfons/design` by name** — the dev Vite config
+- **Prototype markup imports `@motivka/design` by name** — the dev Vite config
   aliases it to `src/`, so a winning page moves to a real consumer unchanged.
 - **The glow contract**: `data-alfons-working="what you are composing"` on the
   region under construction draws an animated `--accent` outline with that

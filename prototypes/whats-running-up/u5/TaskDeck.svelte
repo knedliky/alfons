@@ -30,7 +30,7 @@
 	 *    positioning after a refill is a jump to the reader's own task rather than
 	 *    a smooth scroll past everything between.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import type { Task } from './tasks.ts';
 	import type { Scope } from './scope.ts';
 	import TaskCard from './TaskCard.svelte';

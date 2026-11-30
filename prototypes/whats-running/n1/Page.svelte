@@ -7,7 +7,7 @@
 	 * Depth is one tap, in place. Everything absent was removed deliberately, to
 	 * find out whether the page still answers its question without it.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import RunningRow, { type RunningTask } from './RunningRow.svelte';
 
 	const inMotion: RunningTask[] = [

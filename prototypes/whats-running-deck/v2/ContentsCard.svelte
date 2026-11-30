@@ -28,7 +28,7 @@
 	 * empty state. See the note in Page.svelte for why that is one card and not
 	 * two.
 	 */
-	import { Icon } from '@alfons/design';
+	import { Icon } from '@motivka/design';
 	import NothingRunning from './NothingRunning.svelte';
 	import StatusMark from './StatusMark.svelte';
 	import { describeMotion, elapsedSince, type RunningTask } from './tasks.ts';

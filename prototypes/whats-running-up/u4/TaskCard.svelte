@@ -17,7 +17,7 @@
 	 * actually happens, and aria-expanded says whether it has already happened, so
 	 * a screen reader user is never told they are about to navigate.
 	 */
-	import { Icon } from '@alfons/design';
+	import { Icon } from '@motivka/design';
 	import { elapsedSince, type RunningTask } from './tasks.ts';
 	import StatusMark from './StatusMark.svelte';
 

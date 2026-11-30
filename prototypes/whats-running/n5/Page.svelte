@@ -21,7 +21,7 @@
 	 *   /dev/whats-running/n5?scene=running   four running, held still
 	 *   /dev/whats-running/n5?scene=idle      nothing running, held still
 	 */
-	import { Container, Footer, Header, PageFrame, PageSection } from '@alfons/design';
+	import { Container, Footer, Header, PageFrame, PageSection } from '@motivka/design';
 	import IdleInstrument from './IdleInstrument.svelte';
 	import RunnerChannel from './RunnerChannel.svelte';
 	import Tape from './Tape.svelte';

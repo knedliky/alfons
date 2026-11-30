@@ -62,7 +62,7 @@
 	 * state, real back always works, prefers-reduced-motion respected. The full
 	 * brief is in round.json beside this file.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import { findProject, findRelease, projects, releasesOf } from './corpus.ts';
 	import NothingRunning from './NothingRunning.svelte';
 	import ProjectIndexScreen from './ProjectIndexScreen.svelte';

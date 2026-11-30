@@ -21,7 +21,7 @@
 	 * there is no task screen and a task row is not tappable. That is where this
 	 * approach's depth stops downward.
 	 */
-	import { Icon, Pill } from '@alfons/design';
+	import { Icon, Pill } from '@motivka/design';
 	import type { Release } from './corpus.ts';
 	import { runningCount, tasksByPhase } from './corpus.ts';
 	import StatusMark from './StatusMark.svelte';

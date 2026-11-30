@@ -24,7 +24,7 @@
 	 * Button is a centred pill. Same missing destination-row component the
 	 * last two rounds reported.
 	 */
-	import { Pill } from '@alfons/design';
+	import { Pill } from '@motivka/design';
 	import type { Release } from './corpus.ts';
 	import { runningCount, tasksByPhase } from './corpus.ts';
 	import type { RunningTask } from './tasks.ts';

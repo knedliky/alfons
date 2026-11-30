@@ -10,7 +10,7 @@
 	 * ghost, flush) so no bare <button> is introduced. The row's own rule and
 	 * fill live on the inner element, which is where the grounding belongs.
 	 */
-	import { Card } from '@alfons/design';
+	import { Card } from '@motivka/design';
 	import StatusMark from './StatusMark.svelte';
 	import type { Task } from './corpus.ts';
 

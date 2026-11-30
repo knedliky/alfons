@@ -8,39 +8,40 @@
  * from a lookup service is indistinguishable from a true negative, so every
  * doubt has to become a refusal to start instead.
  */
-import { readFileSync, statSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, statSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import type { Manifest } from '../manifest/types.js';
+import { sourceDigest } from '../manifest/source-digest.js';
 
 /** Must match SCHEMA_VERSION in scripts/generate-manifest.ts. */
 const EXPECTED_SCHEMA_VERSION = 5;
 
 export const ROOT = join(import.meta.dirname, '..', '..');
 export const MANIFEST_PATH = join(ROOT, 'alfons.manifest.json');
-/**
- * The directories the generator reads, and therefore the only ones whose
- * mtimes can make the manifest stale.
- *
- * A whitelist rather than a blacklist, because the first version excluded
- * src/mcp by name and then reported the manifest stale the moment src/rules
- * appeared — the manifest was fine, and the check was wrong. Listing what is
- * read cannot go wrong that way: a new directory is not a source of staleness
- * until the generator is taught to read it, and teaching it means editing this
- * list too.
- */
-const WATCHED = ['components', 'tokens', 'stories'].map((name) => join(ROOT, 'src', name));
 
-/** Newest mtime under a directory. */
-function newestModification(dir: string): number {
-	let newest = 0;
-	for (const entry of readdirSync(dir, { withFileTypes: true })) {
-		const full = join(dir, entry.name);
-		newest = Math.max(
-			newest,
-			entry.isDirectory() ? newestModification(full) : statSync(full).mtimeMs
-		);
-	}
-	return newest;
+/**
+ * Refuse a manifest whose source inputs changed after it was generated.
+ *
+ * Staleness by content rather than by mtime. The mtime version reported every
+ * fresh clone stale, because a checkout stamps files in whatever order it
+ * writes them, so CI failed on manifests whose contents were current. The
+ * digest covers exactly the files the generator reads (source-digest.ts),
+ * which keeps the old whitelist's property: a directory the generator does not
+ * read cannot make the manifest stale.
+ *
+ * Hashing is a read, not a parse, so a call stays a lookup. Skipped when the
+ * source tree is absent, which is legitimate: a consumer may have only the
+ * published files.
+ */
+export function assertManifestFresh(manifest: Manifest, root: string = ROOT): void {
+	const current = sourceDigest(root);
+	if (current === null) return;
+	if (manifest.sourceDigest === current) return;
+	throw new Error(
+		`Manifest does not match the source tree under ${join(root, 'src')}. Run ` +
+			'`bun run manifest`. Serving the stale copy would answer confidently about ' +
+			'components as they used to be.'
+	);
 }
 
 export function loadManifest(): Manifest {
@@ -84,19 +85,7 @@ export function loadManifest(): Manifest {
 		);
 	}
 
-	// Staleness by mtime rather than by re-parsing. The tools deliberately never
-	// read a .svelte file — a call is a lookup, not a parse — but a stat is
-	// cheap and turns "stale" from a schema check into a real one. Skipped when
-	// the source tree is absent, which is legitimate: a consumer may have only
-	// the published files.
-	const manifestAge = statSync(MANIFEST_PATH).mtimeMs;
-	for (const dir of WATCHED.filter(existsSync)) {
-		if (newestModification(dir) <= manifestAge) continue;
-		throw new Error(
-			`Manifest is older than ${dir}. Run \`bun run manifest\`. Serving the stale copy ` +
-				'would answer confidently about components as they used to be.'
-		);
-	}
+	assertManifestFresh(manifest);
 
 	return manifest;
 }

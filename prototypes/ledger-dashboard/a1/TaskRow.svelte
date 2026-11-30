@@ -22,7 +22,7 @@
 	 * the dependency list, because a result that looked different from the
 	 * thing it resolves to would make the reader check twice.
 	 */
-	import { Card } from '@alfons/design';
+	import { Card } from '@motivka/design';
 	import StatusMark from './StatusMark.svelte';
 
 	let {

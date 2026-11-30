@@ -15,7 +15,7 @@
 	 * Deliberately not an aria-live region: the page owns a single polite one, so
 	 * an announcement happens once and says one thing.
 	 */
-	import { Card } from '@alfons/design';
+	import { Card } from '@motivka/design';
 
 	let {
 		message,

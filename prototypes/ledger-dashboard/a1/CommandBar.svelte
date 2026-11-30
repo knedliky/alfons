@@ -26,7 +26,7 @@
 	 * grouped by release rather than ranked flat: recognising the right task
 	 * is mostly recognising the work it sat next to.
 	 */
-	import { Card, Chip, Icon, Input } from '@alfons/design';
+	import { Card, Chip, Icon, Input } from '@motivka/design';
 	import { releaseBySlug } from './corpus';
 	import TaskRow from './TaskRow.svelte';
 

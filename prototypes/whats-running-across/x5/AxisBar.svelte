@@ -28,7 +28,7 @@
 	 * filling half the bar, and Button is a centred pill with its own padding —
 	 * the same missing component three approaches have now reported.
 	 */
-	import { Icon } from '@alfons/design';
+	import { Icon } from '@motivka/design';
 	import type { Level } from './axis.ts';
 	import { LEVELS } from './axis.ts';
 

@@ -23,7 +23,7 @@
 		MainLayout,
 		PageFrame,
 		PageSection
-	} from '@alfons/design';
+	} from '@motivka/design';
 	import ReleaseEntry from './ReleaseEntry.svelte';
 	import StatusMark from './StatusMark.svelte';
 	import TaskRow from './TaskRow.svelte';

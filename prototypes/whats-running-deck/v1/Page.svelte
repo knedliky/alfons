@@ -36,7 +36,7 @@
 	 * in the same position in both states, movement works by swipe and by visible
 	 * control and by keyboard, and the deck never empties.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import NothingRunning from './NothingRunning.svelte';
 	import TaskDeck from './TaskDeck.svelte';
 	import { runningTasks, type RunningTask } from './tasks.ts';

@@ -13,7 +13,7 @@
 	 * and the tally, except the wording of criteria that are already settled,
 	 * which is the part a glance was never going to spend attention on.
 	 */
-	import { Card } from '@alfons/design';
+	import { Card } from '@motivka/design';
 	import CriteriaMeter from './CriteriaMeter.svelte';
 	import StatusMark from './StatusMark.svelte';
 	import {

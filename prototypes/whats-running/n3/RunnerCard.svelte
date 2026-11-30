@@ -12,7 +12,7 @@
 	 * has to cost one unmissable tap and nothing else. It promotes in place; it
 	 * does not navigate.
 	 */
-	import { Card } from '@alfons/design';
+	import { Card } from '@motivka/design';
 	import StageRail from './StageRail.svelte';
 	import StatusFlag from './StatusFlag.svelte';
 	import { describeAge, type Runner } from './runners.ts';

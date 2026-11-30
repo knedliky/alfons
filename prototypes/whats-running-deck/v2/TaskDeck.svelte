@@ -20,7 +20,7 @@
 	 * tick is directly tappable, so a single step backwards is still one tap; and
 	 * ArrowLeft, Home and the swipe all still walk the deck the other way.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import ContentsCard from './ContentsCard.svelte';
 	import TaskCard from './TaskCard.svelte';
 	import type { RunningTask } from './tasks.ts';

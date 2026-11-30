@@ -24,7 +24,7 @@
 	 * so a task that is not building or verifying still cannot be opened, and the
 	 * running view stays exactly as narrow as it was.
 	 */
-	import { Pill } from '@alfons/design';
+	import { Pill } from '@motivka/design';
 	import {
 		documentedLine,
 		phasesOf,

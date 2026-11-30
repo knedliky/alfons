@@ -43,7 +43,7 @@
 	 * label; a two-line rung with a verb over a slug is a Button in name only.
 	 * Named plainly in the report.
 	 */
-	import { Icon } from '@alfons/design';
+	import { Icon } from '@motivka/design';
 	import { LADDER, type Destination, type Scale } from './scale.ts';
 
 	let {

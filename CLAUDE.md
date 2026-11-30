@@ -1,7 +1,7 @@
 ---
 name: design-system
 description: >-
-  Knows the Motivka user-interface design system (Alfons): colour and type
+  Knows the Motivka user-interface design system (@motivka/design, formerly Alfons): colour and type
   tokens, Svelte 5 components, page layout recipes, and review of UI markup
   against the system's rules. Route here to find or build a component, pick a
   token, scaffold a new component, check or fix Svelte markup, or prototype a
@@ -32,7 +32,7 @@ provides:
     via: skill
     status: live
   - id: design_package
-    summary: Tokens and components, installed by git URL as @alfons/design into SvelteKit projects
+    summary: Tokens and components, installed by git URL as @motivka/design into SvelteKit projects
     via: surface
     status: live
   - id: component_catalogue
@@ -46,7 +46,7 @@ consumes:
 # Design system
 
 The one set of tokens and Svelte 5 components behind Motivka's user
-interfaces (project name Alfons). Agents reach it through an MCP server over a
+interfaces (package `@motivka/design`; the project was called Alfons, and internal names such as the `alfons` schema keep that name). Agents reach it through an MCP server over a
 generated manifest, so a lookup always matches the tree.
 
 ## Owns

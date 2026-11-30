@@ -18,7 +18,7 @@
 		PageFrame,
 		PageHeader,
 		PageSection
-	} from '@alfons/design';
+	} from '@motivka/design';
 
 	import CommandBar from './CommandBar.svelte';
 	import ReleaseProgress from './ReleaseProgress.svelte';

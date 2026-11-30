@@ -26,7 +26,7 @@
 	 * hears how to leave. Returning focus to whatever opened the screen is the
 	 * page's job, because only the page knows what that was.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import type { Snippet } from 'svelte';
 
 	let {

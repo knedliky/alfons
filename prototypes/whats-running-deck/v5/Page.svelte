@@ -35,7 +35,7 @@
 	 *    the last card's snap point land precisely at the end of the document,
 	 *    with no dead scroll after it and no snap point out of reach.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import DeckControls from './DeckControls.svelte';
 	import NothingRunning from './NothingRunning.svelte';
 	import VerticalDeck from './VerticalDeck.svelte';

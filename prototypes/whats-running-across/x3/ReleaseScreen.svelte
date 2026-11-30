@@ -24,7 +24,7 @@
 	 *    and a control that goes nowhere is furniture. Going down was not
 	 *    relaxed — a running task's card is a place that already exists.
 	 */
-	import { Icon, Pill } from '@alfons/design';
+	import { Icon, Pill } from '@motivka/design';
 	import type { Release } from './corpus.ts';
 	import { runningCount, tasksByPhase } from './corpus.ts';
 	import StatusMark from './StatusMark.svelte';

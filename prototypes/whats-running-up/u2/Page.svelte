@@ -39,7 +39,7 @@
 	 * back lands on exactly the card that was open — the same contract v4 wrote
 	 * for the grid/card move, extended one level.
 	 */
-	import { Header, PageFrame } from '@alfons/design';
+	import { Header, PageFrame } from '@motivka/design';
 	import NothingRunning from './NothingRunning.svelte';
 	import ProjectView from './ProjectView.svelte';
 	import ReleaseView from './ReleaseView.svelte';

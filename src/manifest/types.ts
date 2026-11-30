@@ -203,4 +203,10 @@ export interface Manifest {
 	 *  a component missing from the manifest is worse than a failed build,
 	 *  because the MCP would confidently report it does not exist. */
 	unparsed: string[];
+	/**
+	 * DERIVED. SHA-256 of the source files the generator read
+	 * (src/manifest/source-digest.ts). The MCP loader recomputes it and refuses
+	 * a manifest whose inputs have changed since it was generated.
+	 */
+	sourceDigest: string;
 }

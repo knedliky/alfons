@@ -21,7 +21,7 @@
 	 * walks the reader's own journey, place by place, which is the trail's
 	 * ordering promise kept by the browser itself.
 	 */
-	import { Button, Icon } from '@alfons/design';
+	import { Button, Icon } from '@motivka/design';
 	import type { Snippet } from 'svelte';
 
 	let {

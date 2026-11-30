@@ -50,7 +50,7 @@
 	 * swipe exactly as a scrolling card does. The release segment truncates
 	 * instead — see the note on `.slug`.
 	 */
-	import { Icon } from '@alfons/design';
+	import { Icon } from '@motivka/design';
 
 	let { segments, label }: { segments: Segment[]; label: string } = $props();
 
