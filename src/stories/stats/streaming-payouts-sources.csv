@@ -1,0 +1,37 @@
+source,period,method,basis,platform,usd_per_1000,used_in_estimate
+Duetti Music Economics Report,2024,"Independent artists' royalty statements, global (mostly US/UK)",R,Amazon Music,8.8,1
+Duetti Music Economics Report,2024,,R,Tidal,6.8,1
+Duetti Music Economics Report,2024,,R,Apple Music,6.2,1
+Duetti Music Economics Report,2024,,R,YouTube,4.8,1
+Duetti Music Economics Report,2024,,R,Deezer,4.8,1
+Duetti Music Economics Report,2024,,R,Pandora,3.2,1
+Duetti Music Economics Report,2024,,R,Spotify,3.0,1
+Dynamoi royalty data (typical rate),Sep 2025 - Aug 2026,"Distributor statements, all tiers, weighted across markets",R,Amazon Music,8.08,1
+Dynamoi royalty data (typical rate),Sep 2025 - Aug 2026,,R,Tidal,7.68,1
+Dynamoi royalty data (typical rate),Sep 2025 - Aug 2026,,R,YouTube,7.01,1
+Dynamoi royalty data (typical rate),Sep 2025 - Aug 2026,,R,Apple Music,6.12,1
+Dynamoi royalty data (typical rate),Sep 2025 - Aug 2026,,R,Spotify,3.68,1
+Dynamoi royalty data (typical rate),Sep 2025 - Aug 2026,,R,Deezer,3.42,1
+Dynamoi royalty data (median),to Mar 2026,"Distributor statements, 2 markets only",R,Qobuz,16.11,1
+"Benn Jordan (The Flashbulb), own statements",2024 (pub. Jan 2025),One independent artist owning 100% of rights,R,Qobuz,13.6,1
+"Benn Jordan (The Flashbulb), own statements",2024 (pub. Jan 2025),,R,Amazon Music,9.6,1
+"Benn Jordan (The Flashbulb), own statements",2024 (pub. Jan 2025),,R,Tidal,7.8,1
+"Benn Jordan (The Flashbulb), own statements",2024 (pub. Jan 2025),,R,Deezer,7.0,1
+"Benn Jordan (The Flashbulb), own statements",2024 (pub. Jan 2025),,R,Apple Music,6.1,1
+"Benn Jordan (The Flashbulb), own statements",2024 (pub. Jan 2025),,R,Spotify,2.9,1
+"Benn Jordan (The Flashbulb), own statements",2024 (pub. Jan 2025),,R,YouTube,2.7,1
+"Benn Jordan (The Flashbulb), own statements",2024 (pub. Jan 2025),,R,Pandora,2.7,1
+Dynamoi paid-tier medians,Sep 2019 - Jul 2026,"Paid tier only, median of country rates",R,YouTube,6.85,0
+Dynamoi paid-tier medians,Sep 2019 - Jul 2026,,R,Tidal,6.37,0
+Dynamoi paid-tier medians,Sep 2019 - Jul 2026,,R,Amazon Music,6.07,0
+Dynamoi paid-tier medians,Sep 2019 - Jul 2026,,R,Apple Music,4.98,0
+Dynamoi paid-tier medians,Sep 2019 - Jul 2026,,R,Spotify,2.53,0
+Dynamoi Spotify US study,Jan 2026,US listeners only,R,Spotify,4.43,0
+"Qobuz, audited disclosure",FY to Mar 2024,"Labels AND publishers, company-wide",A,Qobuz,18.73,0
+Apple Music letter to artists,2020,"Labels AND publishers, individual paid plans only",A,Apple Music,10.0,0
+NMPA from MLC data,May 2026,US publishing only (mechanical + performance),P,Amazon Music,3.743,0
+NMPA from MLC data,May 2026,,P,Apple Music,2.367,0
+NMPA from MLC data,May 2026,,P,YouTube,2.159,0
+NMPA from MLC data,May 2026,,P,Spotify,1.346,0
+The Trichordist / Digital Music News,2017-2018,One mid-size indie label's statements,R,Tidal,12.84,0
+The Trichordist / Digital Music News,2017-2018,,R,Amazon Music,4.02,0

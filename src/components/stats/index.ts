@@ -6,3 +6,6 @@ export type { BarChartProps, BarChartItem } from './BarChart.svelte';
 
 export { default as LineChart } from './LineChart.svelte';
 export type { LineChartProps, TimeseriesDataPoint } from './LineChart.svelte';
+
+export { default as PixelBarChart } from './PixelBarChart.svelte';
+export type { PixelBarChartProps, PixelBarItem, PixelBarEmphasis } from './PixelBarChart.svelte';
