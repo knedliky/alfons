@@ -3897,6 +3897,76 @@
       "layoutTier": null
     },
     {
+      "name": "PixelBarChart",
+      "category": "stats",
+      "path": "src/components/stats/PixelBarChart.svelte",
+      "propsSource": "interface",
+      "props": [
+        {
+          "name": "blockRows",
+          "type": "number",
+          "optional": true
+        },
+        {
+          "name": "data",
+          "type": "PixelBarItem[]",
+          "optional": false
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "optional": true
+        },
+        {
+          "name": "size",
+          "type": "'screen' | 'story'",
+          "optional": true
+        },
+        {
+          "name": "unit",
+          "type": "number",
+          "optional": false
+        }
+      ],
+      "tokensUsed": [
+        "--accent",
+        "--font-monospace",
+        "--fs-2xl",
+        "--fs-md",
+        "--fw-regular",
+        "--ink-300",
+        "--lh-snug",
+        "--opacity-tertiary",
+        "--pixel-bar-block",
+        "--pixel-bar-columns",
+        "--pixel-bar-fill",
+        "--pixel-bar-gap",
+        "--pixel-bar-label-width",
+        "--pixel-bar-rows",
+        "--pixel-bar-value-width",
+        "--sp-05",
+        "--sp-3",
+        "--sp-5",
+        "--space-4",
+        "--space-5",
+        "--space-7",
+        "--text-muted",
+        "--text-primary"
+      ],
+      "composes": [],
+      "importedBy": [],
+      "exported": true,
+      "summary": "PixelBarChart",
+      "usage": "`<PixelBarChart data={payouts} unit={1} size=\"story\" label=\"Payout per 1,000 streams\" />`",
+      "features": [
+        "a lo-fi horizontal bar chart for terminal screens. Each row is name",
+        "bar"
+      ],
+      "storyId": "stats-pixelbarchart",
+      "lifecycle": null,
+      "layoutTier": null
+    },
+    {
       "name": "Popover",
       "category": "overlays",
       "path": "src/components/overlays/Popover.svelte",
@@ -5764,6 +5834,84 @@
       "layoutTier": null
     },
     {
+      "name": "TerminalScreen",
+      "category": "cards",
+      "path": "src/components/cards/TerminalScreen.svelte",
+      "propsSource": "interface",
+      "props": [
+        {
+          "name": "children",
+          "type": "Snippet",
+          "optional": false
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "optional": true
+        },
+        {
+          "name": "size",
+          "type": "'screen' | 'story'",
+          "optional": true
+        },
+        {
+          "name": "subtitle",
+          "type": "string",
+          "optional": true
+        },
+        {
+          "name": "texture",
+          "type": "string",
+          "optional": true
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "optional": true
+        }
+      ],
+      "tokensUsed": [
+        "--font-monospace",
+        "--fs-2xl",
+        "--fs-3xl",
+        "--fs-md",
+        "--fs-xl",
+        "--fw-regular",
+        "--lh-snug",
+        "--radius-2",
+        "--radius-3",
+        "--shadow-3",
+        "--sp-05",
+        "--sp-12",
+        "--sp-2",
+        "--space-10",
+        "--space-2",
+        "--space-4",
+        "--space-5",
+        "--space-6",
+        "--space-7",
+        "--space-9",
+        "--steel-200",
+        "--surface-card",
+        "--surface-sunken",
+        "--text-primary",
+        "--text-secondary"
+      ],
+      "composes": [],
+      "importedBy": [],
+      "exported": true,
+      "summary": "TerminalScreen",
+      "usage": "`<TerminalScreen title=\"Spotify pays artists 2.3× less than Tidal\" subtitle=\"per 1,000 streams, from …\" size=\"story\"><PixelBarChart … /></TerminalScreen>`",
+      "features": [
+        "the agent console's chassis and sunken screen",
+        "stripped to the frame",
+        "for"
+      ],
+      "storyId": null,
+      "lifecycle": null,
+      "layoutTier": null
+    },
+    {
       "name": "Textarea",
       "category": "atoms",
       "path": "src/components/atoms/Textarea.svelte",
@@ -6192,6 +6340,7 @@
         "PageHeader",
         "Pagination",
         "Pill",
+        "PixelBarChart",
         "Portrait",
         "ProgressBar",
         "RangeSlider",
@@ -6419,7 +6568,7 @@
         "LongreadArticle"
       ],
       "usedInTokenLayer": true,
-      "usedInStories": false,
+      "usedInStories": true,
       "lifecycle": {
         "status": "live",
         "replacement": null,
@@ -6473,7 +6622,7 @@
       "layer": "semantic",
       "referencedBy": [],
       "usedInTokenLayer": true,
-      "usedInStories": false,
+      "usedInStories": true,
       "lifecycle": {
         "status": "live",
         "replacement": null,
@@ -8170,6 +8319,7 @@
         "Pagination",
         "PeekSheet",
         "Pill",
+        "PixelBarChart",
         "ProgressBar",
         "ProjectBody",
         "PushedScreen",
@@ -8181,6 +8331,7 @@
         "Tabs",
         "TaskCard",
         "TaskCell",
+        "TerminalScreen",
         "TextField",
         "ToggleGroup"
       ],
@@ -8393,7 +8544,10 @@
       "category": "typography",
       "surface": "public",
       "layer": "semantic",
-      "referencedBy": [],
+      "referencedBy": [
+        "PixelBarChart",
+        "TerminalScreen"
+      ],
       "usedInTokenLayer": true,
       "usedInStories": false,
       "lifecycle": {
@@ -8411,7 +8565,9 @@
       "category": "typography",
       "surface": "public",
       "layer": "semantic",
-      "referencedBy": [],
+      "referencedBy": [
+        "TerminalScreen"
+      ],
       "usedInTokenLayer": true,
       "usedInStories": false,
       "lifecycle": {
@@ -8467,7 +8623,10 @@
       "category": "typography",
       "surface": "public",
       "layer": "semantic",
-      "referencedBy": [],
+      "referencedBy": [
+        "PixelBarChart",
+        "TerminalScreen"
+      ],
       "usedInTokenLayer": true,
       "usedInStories": false,
       "lifecycle": {
@@ -8506,7 +8665,8 @@
       "surface": "public",
       "layer": "semantic",
       "referencedBy": [
-        "PageHeader"
+        "PageHeader",
+        "TerminalScreen"
       ],
       "usedInTokenLayer": true,
       "usedInStories": false,
@@ -8622,7 +8782,9 @@
       "layer": "semantic",
       "referencedBy": [
         "Badge",
-        "LongreadArticle"
+        "LongreadArticle",
+        "PixelBarChart",
+        "TerminalScreen"
       ],
       "usedInTokenLayer": true,
       "usedInStories": false,
@@ -9033,7 +9195,9 @@
       "category": "colours",
       "surface": "public",
       "layer": "primitive",
-      "referencedBy": [],
+      "referencedBy": [
+        "PixelBarChart"
+      ],
       "usedInTokenLayer": true,
       "usedInStories": false,
       "lifecycle": {
@@ -9297,7 +9461,9 @@
       "surface": "public",
       "layer": "semantic",
       "referencedBy": [
-        "SectionList"
+        "PixelBarChart",
+        "SectionList",
+        "TerminalScreen"
       ],
       "usedInTokenLayer": true,
       "usedInStories": false,
@@ -9374,6 +9540,7 @@
       "layer": "semantic",
       "referencedBy": [
         "NothingRunning",
+        "PixelBarChart",
         "SkeletonCard",
         "SkeletonHero",
         "StatusMark"
@@ -9538,7 +9705,8 @@
       "surface": "public",
       "layer": "semantic",
       "referencedBy": [
-        "LongreadArticle"
+        "LongreadArticle",
+        "TerminalScreen"
       ],
       "usedInTokenLayer": true,
       "usedInStories": false,
@@ -9557,7 +9725,9 @@
       "category": "spacing",
       "surface": "public",
       "layer": "semantic",
-      "referencedBy": [],
+      "referencedBy": [
+        "TerminalScreen"
+      ],
       "usedInTokenLayer": true,
       "usedInStories": false,
       "lifecycle": {
@@ -9893,7 +10063,9 @@
       "category": "elevation",
       "surface": "public",
       "layer": "primitive",
-      "referencedBy": [],
+      "referencedBy": [
+        "TerminalScreen"
+      ],
       "usedInTokenLayer": true,
       "usedInStories": false,
       "lifecycle": {
@@ -10194,7 +10366,10 @@
       "category": "spacing",
       "surface": "public",
       "layer": "semantic",
-      "referencedBy": [],
+      "referencedBy": [
+        "PixelBarChart",
+        "TerminalScreen"
+      ],
       "usedInTokenLayer": false,
       "usedInStories": false,
       "lifecycle": {
@@ -10248,9 +10423,11 @@
       "category": "spacing",
       "surface": "public",
       "layer": "semantic",
-      "referencedBy": [],
+      "referencedBy": [
+        "TerminalScreen"
+      ],
       "usedInTokenLayer": false,
-      "usedInStories": false,
+      "usedInStories": true,
       "lifecycle": {
         "status": "live",
         "replacement": null,
@@ -10284,7 +10461,9 @@
       "category": "spacing",
       "surface": "public",
       "layer": "semantic",
-      "referencedBy": [],
+      "referencedBy": [
+        "TerminalScreen"
+      ],
       "usedInTokenLayer": false,
       "usedInStories": false,
       "lifecycle": {
@@ -10320,7 +10499,9 @@
       "category": "spacing",
       "surface": "public",
       "layer": "semantic",
-      "referencedBy": [],
+      "referencedBy": [
+        "PixelBarChart"
+      ],
       "usedInTokenLayer": false,
       "usedInStories": false,
       "lifecycle": {
@@ -10374,7 +10555,9 @@
       "category": "spacing",
       "surface": "public",
       "layer": "semantic",
-      "referencedBy": [],
+      "referencedBy": [
+        "PixelBarChart"
+      ],
       "usedInTokenLayer": false,
       "usedInStories": false,
       "lifecycle": {
@@ -10479,7 +10662,8 @@
         "LongreadArticle",
         "PageHeader",
         "SectionHeader",
-        "TaskCell"
+        "TaskCell",
+        "TerminalScreen"
       ],
       "usedInTokenLayer": false,
       "usedInStories": false,
@@ -10548,6 +10732,7 @@
         "TaskCard",
         "TaskCell",
         "TaskDeck",
+        "TerminalScreen",
         "TextField",
         "Toast",
         "Tooltip"
@@ -10640,6 +10825,7 @@
         "PageHeader",
         "Pagination",
         "PeekSheet",
+        "PixelBarChart",
         "Popover",
         "ProjectBody",
         "PushedScreen",
@@ -10653,6 +10839,7 @@
         "TaskCard",
         "TaskDeck",
         "TaskGrid",
+        "TerminalScreen",
         "TextField",
         "Textarea",
         "Toast"
@@ -10683,6 +10870,7 @@
         "Modal",
         "NothingRunning",
         "PageHeader",
+        "PixelBarChart",
         "RadioGroup",
         "ReleaseBody",
         "SectionHeader",
@@ -10690,6 +10878,7 @@
         "SkeletonHero",
         "StatCard",
         "Tabs",
+        "TerminalScreen",
         "Textarea",
         "Toast"
       ],
@@ -10719,7 +10908,8 @@
         "SectionHeader",
         "SectionList",
         "SkeletonHero",
-        "Tabs"
+        "Tabs",
+        "TerminalScreen"
       ],
       "usedInTokenLayer": true,
       "usedInStories": true,
@@ -10739,8 +10929,10 @@
         "Header",
         "LongreadHero",
         "LongreadSection",
+        "PixelBarChart",
         "ScaleControl",
-        "TaskDeck"
+        "TaskDeck",
+        "TerminalScreen"
       ],
       "usedInTokenLayer": false,
       "usedInStories": false,
@@ -10774,7 +10966,8 @@
       "surface": "public",
       "layer": "semantic",
       "referencedBy": [
-        "LongreadArticle"
+        "LongreadArticle",
+        "TerminalScreen"
       ],
       "usedInTokenLayer": false,
       "usedInStories": false,
@@ -10926,7 +11119,8 @@
       "surface": "public",
       "layer": "primitive",
       "referencedBy": [
-        "Badge"
+        "Badge",
+        "TerminalScreen"
       ],
       "usedInTokenLayer": true,
       "usedInStories": false,
@@ -10979,7 +11173,8 @@
       "layer": "semantic",
       "referencedBy": [
         "AgentInput",
-        "Surface"
+        "Surface",
+        "TerminalScreen"
       ],
       "usedInTokenLayer": true,
       "usedInStories": false,
@@ -11107,7 +11302,9 @@
       "category": "colours",
       "surface": "public",
       "layer": "semantic",
-      "referencedBy": [],
+      "referencedBy": [
+        "TerminalScreen"
+      ],
       "usedInTokenLayer": false,
       "usedInStories": false,
       "lifecycle": {
@@ -11303,6 +11500,7 @@
         "NumberField",
         "Pagination",
         "PeekSheet",
+        "PixelBarChart",
         "ProjectBody",
         "PushedScreen",
         "Radio",
@@ -11371,6 +11569,7 @@
         "PageLayout",
         "Pagination",
         "PeekSheet",
+        "PixelBarChart",
         "Portrait",
         "ProgressBar",
         "PushedScreen",
@@ -11386,6 +11585,7 @@
         "TaskCard",
         "TaskCell",
         "TaskDeck",
+        "TerminalScreen",
         "TextField",
         "Textarea",
         "Toast",
@@ -11446,6 +11646,7 @@
         "StatCard",
         "Tabs",
         "TaskCard",
+        "TerminalScreen",
         "Toast"
       ],
       "usedInTokenLayer": true,
@@ -13806,5 +14007,5 @@
   ],
   "tailwindShadowed": [],
   "unparsed": [],
-  "sourceDigest": "8e3b24e6e456a61853d791b5483b57284f8033f149a8c96b59964458e6b6fcdc"
+  "sourceDigest": "ef8374e99ee3c101c0ccc3b3fed931be00309c89fdca22dec87b18956eeffa9c"
 }
